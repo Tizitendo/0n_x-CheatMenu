@@ -1,0 +1,10 @@
+{
+	"name": "CheatMenu",
+	"version_number": "1.0.0",
+	"website_url": "https://github.com/Tizitendo/0n_x-LootPoolLimiterReturns",
+	"description": "idk, what do you think this mod does?",
+	"dependencies": [
+		"ReturnOfModding-ReturnOfModding-1.0.48",
+		"ReturnsAPI-ReturnsAPI-1.0.0"
+	]
+}
